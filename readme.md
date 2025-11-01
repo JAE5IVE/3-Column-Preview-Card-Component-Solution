@@ -36,7 +36,7 @@ Users should be able to:
 ### Links
 
 - **Solution URL:** [https://github.com/JAE5IVE/3-Column-Preview-Card-Component-Solution]
-- **Live Site URL:** []
+- **Live Site URL:** [https://3-column-previeww.netlify.app/]
 
 ---
 
